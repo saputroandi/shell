@@ -1,0 +1,4 @@
+{
+  "orders": "https://poc-mfe-orders.pages.dev/remoteEntry.json",
+  "reports": "https://poc-mfe-reports.pages.dev/remoteEntry.json"
+}

@@ -1,0 +1,4 @@
+{
+  "orders": "http://localhost:4101/remoteEntry.json",
+  "reports": "http://localhost:4102/remoteEntry.json"
+}
