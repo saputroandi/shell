@@ -1,4 +1,4 @@
 {
-  "orders": "https://poc-mfe-orders.pages.dev/remoteEntry.json",
-  "reports": "https://poc-mfe-reports.pages.dev/remoteEntry.json"
+  "orders": "https://orders-site.pages.dev/remoteEntry.json",
+  "reports": "https://reports-fss.pages.dev/remoteEntry.json"
 }
